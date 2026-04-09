@@ -1,0 +1,11 @@
+.Ticket{
+    border: 3px solid red;
+    border-radius: 15px;
+    width: 300px;
+    padding: 15px;
+    margin: 20px auto;
+    display: block;
+    text-align: center;
+    /* background-color: #f9f9f9; */
+    box-sizing: border-box;
+}
